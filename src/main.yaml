@@ -21,8 +21,6 @@ $schema: Dialog
        说:
         - 同学，你好👏欢迎来到吴枫的案例分享。
           <audio src="https://res.pandateacher.com/V8AW1XH31669688182658.mp4" controls/>
-        - 最近我搭建了一个 **AI** **项目**的开源站点👉 **AIOS** ，但很多同学反映不太熟悉 **GitHub** 的使用方式。
-        - 所以，本次案例我会开始带你接触**开发者必备的开源工具——** **GitHub**，点击 Enter 开始吧👇
   - 大纲:
       标题: 一、案例背景
       等级: 1
